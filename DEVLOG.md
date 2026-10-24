@@ -5,3 +5,4 @@
 - 2026-10-12: Drafted a few bullet points to expand into proper docs later.
 - 2026-10-16: Checked recent issues and bookmarked the ones that look quick to handle.
 - 2026-10-17: Re-read the README to refresh context; the setup flow still makes sense.
+- 2026-10-24: Light session: read through the code paths I touched last time.
